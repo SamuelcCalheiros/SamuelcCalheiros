@@ -3,7 +3,7 @@
 🚀 **Student of ADS | Python**  
 🇧🇷 Brazil
 
-I am a student of **Systems Analysis and Development (ADS)** and I have a great interest in the world of **programming**. Currently, I am taking my first steps in **Python**, exploring its fundamental concepts and developing my skills in practice. I am curious to learn more and more about **technology** and I constantly seek to evolve, facing new challenges and expanding my knowledge in the area of ​**​software development**.
+I am a student of **Information Systems Engineering and Management (LGSI)** and I have a great interest in the world of **programming**. Currently, I am taking my first steps in **Python and C**, exploring its fundamental concepts and developing my skills in practice. I am curious to learn more and more about **technology** and I constantly seek to evolve, facing new challenges and expanding my knowledge in the area of ​**​software development**.
 
 ---
 
@@ -24,13 +24,14 @@ I am a student of **Systems Analysis and Development (ADS)** and I have a great 
 ## 🧠 What I do
 
 
--   📚 Student of ADS
+-   📚 Student of LEGSI
 
 ---
 
 ## 🛠️ Tech Stack
 
 <img src="https://devicon-website.vercel.app/api/python/original.svg" style="width: 5%; height: auto;" alt="Descrição"></img>
+<img src="https://devicon-website.vercel.app/api/c/original.svg" style="width: 5%; height: auto;" alt="Linguagem C"></img>
 
 ---
 
