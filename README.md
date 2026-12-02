@@ -1,6 +1,6 @@
 # Hi 👋, I'm Samuel Calheiros
 
-🚀 **Student of ADS | Python**  
+🚀 **Student of LEGSI | C and Python**  
 🇧🇷 Brazil
 
 I am a student of **Information Systems Engineering and Management (LGSI)** and I have a great interest in the world of **programming**. Currently, I am taking my first steps in **Python and C**, exploring its fundamental concepts and developing my skills in practice. I am curious to learn more and more about **technology** and I constantly seek to evolve, facing new challenges and expanding my knowledge in the area of ​**​software development**.
